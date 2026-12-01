@@ -37,7 +37,7 @@ The database contains four tables:
 - sql/retail_sales.sql – Database creation and sample data.
 
 ## 📈 Project Status
-Database and sample data setup completed. Business analysis queries are in progress.
+Database creation, sample data insertion, and business analysis queries completed successfully using MySQL Workbench.
 
 ## 👨‍💻 Author
 Vishal Dubey
