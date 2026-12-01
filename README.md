@@ -1,45 +1,43 @@
-# Retail-Sales-SQL-Analysis
-A SQL-based retail sales analysis project using MySQL to analyze customers, products, orders, and revenue.
 # Retail Sales & Customer Analysis using MySQL
 
-## 📌 Project Overview
-This project focuses on analyzing retail sales data using MySQL. The goal is to explore customer purchasing behavior, product performance, and revenue trends.
+## Project Overview
+This project focuses on analyzing retail sales data using MySQL to understand customer purchasing behavior, product performance, and revenue trends.
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 - MySQL
 - MySQL Workbench
 - SQL
 
-## 🗄️ Database Structure
-The database contains four tables:
-1. Customers
-2. Products
-3. Orders
-4. Order_Items
+## Database Tables
+- Customers
+- Products
+- Orders
+- Order_Items
 
-## 📊 Key Business Questions
-- What is the total sales revenue?
-- Which products generate the highest revenue?
-- Who are the top customers?
-- Which cities generate the most sales?
-- What are the monthly sales trends?
+## SQL Analysis
+The project includes the following analysis:
 
-## 💡 SQL Concepts
-- SELECT, WHERE, ORDER BY
-- GROUP BY and HAVING
-- Aggregate Functions
-- Joins
-- Subqueries
-- CTEs
-- Window Functions
+1. Total Revenue Analysis
+2. Top Selling Products
+3. Top Customers by Spending
+4. Revenue by Product Category
+5. Monthly Revenue Analysis
+6. Order Status Analysis
 
-## 📁 Project Structure
-- sql/retail_sales.sql – Database creation and sample data.
+## Key Insights
+- Total Revenue: 207,100
+- Electronics generated the highest revenue.
+- Rahul Sharma was the highest spending customer.
+- Delivered orders accounted for the majority of orders.
+- Monthly revenue was highest in February 2026.
 
-## 📈 Project Status
-Database creation, sample data insertion, and business analysis queries completed successfully using MySQL Workbench.
+## Project Files
+- `sql/retail_sales.sql` – Database creation and sample data.
+- `analysis_queries.sql` – SQL analysis queries.
 
-## 👨‍💻 Author
+## Screenshots
+Project execution results are available in the repository.
+
+## Author
 Vishal Dubey
-
 GitHub: https://github.com/VishalDubey22
